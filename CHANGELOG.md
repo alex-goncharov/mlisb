@@ -6,6 +6,8 @@ What changed in each released version of mlisb, newest first. The format follows
 
 ## [Unreleased]
 
+## [0.1.17] - 2026-12-03
+
 ### Added
 
 - `mlisb hook install` works with GitHub Copilot CLI, Codex, Gemini CLI and Antigravity as well as
@@ -215,7 +217,8 @@ First release.
 - Settings for text size and line width.
 - Automatic updates, a Homebrew cask, and third-party license notices in the About window.
 
-[Unreleased]: https://github.com/favoretti/mlisb/compare/v0.1.16...HEAD
+[Unreleased]: https://github.com/favoretti/mlisb/compare/v0.1.17...HEAD
+[0.1.17]: https://github.com/favoretti/mlisb/compare/v0.1.16...v0.1.17
 [0.1.16]: https://github.com/favoretti/mlisb/compare/v0.1.15...v0.1.16
 [0.1.15]: https://github.com/favoretti/mlisb/compare/v0.1.14...v0.1.15
 [0.1.14]: https://github.com/favoretti/mlisb/compare/v0.1.13...v0.1.14
